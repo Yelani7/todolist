@@ -1,0 +1,61 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background-color: white;
+    font-size: 20px;
+}
+header{
+    background-color:rgb(77, 29, 77);
+    width: 100%;
+    padding: 1px;
+}
+h1{
+    font-family:'Dancing Script' , cursive;
+    font-size: 5em;
+    text-align: center;
+    color:hotpink;
+}
+section{
+    display: flex;
+    gap: 60px;
+    justify-content: center;
+    background-color:whitesmoke;
+    margin: 0;
+}
+.action p{
+    border-radius: 20px;
+    text-align: center;
+    cursor: pointer;
+    background-color: lightpink;
+    font-style: italic;
+    font-weight: bold;
+    padding: 10px 20px;
+    z-index: 1;
+    
+}
+#saisie{
+    display: none;
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+input{
+    border-radius: 20px;
+    background-color: whitesmoke;
+    z-index: 10;
+    position: absolute;
+    padding: 40px 50px;
+}
+div{
+    position: relative;
+}
+.out{
+    text-decoration: line-through;
+    color: #696666;
+}
+.placeholder{
+    font-style: italic;
+    font-weight: bold;
+}
+
